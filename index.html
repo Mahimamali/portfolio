@@ -28,7 +28,7 @@
       <div class="hero-copy">
         <p class="eyebrow"><span class="status-dot"></span> DEVOPS &nbsp; / &nbsp; PLATFORM ENGINEERING</p>
         <h1>Building the systems <span>behind the scenes.</span></h1>
-        <p class="hero-intro">Hi, I'm Mahima. I build reliable cloud infrastructure, streamline releases, and turn repetitive work into intelligent automation.</p>
+        <p class="hero-intro">Hi, I'm Mahima. I build multi-cloud infrastructure with Terraform, operate Kubernetes platforms, and automate the path from code to production.</p>
         <div class="hero-actions">
           <a class="button button-dark" href="#projects">Explore my work <span aria-hidden="true">↗</span></a>
           <a class="text-link" href="#contact">Get in touch <span aria-hidden="true">→</span></a>
@@ -74,22 +74,38 @@
             <div class="tags"><span>Terraform</span><span>Kubernetes</span><span>OCI &amp; AWS</span><span>GitLab CI/CD</span><span>Python</span></div>
           </div>
         </div>
-        <div class="skill-line"><span>MORE IN MY TOOLKIT</span><p>Docker <i>/</i> Helm <i>/</i> Prometheus <i>/</i> Grafana <i>/</i> Bash <i>/</i> JFrog <i>/</i> Terragrunt</p></div>
+        <div class="expertise-heading"><p class="eyebrow muted">THE DEVOPS TOOLKIT</p><h3>From infrastructure to insight.</h3><p>Practical experience across the platform lifecycle.</p></div>
+        <div class="expertise-grid">
+          <article class="expertise-card"><span>01 / CLOUD &amp; IaC</span><h4>Multi-cloud foundations</h4><p>Provisioning OCI and AWS infrastructure with reusable Terraform modules, remote state, networking, storage, and IAM.</p><div class="tags"><span>OCI</span><span>AWS</span><span>Terraform</span><span>Terragrunt</span><span>Pulumi</span></div></article>
+          <article class="expertise-card"><span>02 / CONTAINERS</span><h4>Kubernetes operations</h4><p>Deploying with Helm, troubleshooting workloads, and supporting autoscaling across Kubernetes clusters.</p><div class="tags"><span>Kubernetes</span><span>Docker</span><span>Helm</span><span>HPA</span><span>Cluster Autoscaler</span></div></article>
+          <article class="expertise-card"><span>03 / DELIVERY</span><h4>CI/CD &amp; releases</h4><p>Building pipelines, supporting blue-green releases, and managing container images, charts, and build artifacts.</p><div class="tags"><span>GitLab CI/CD</span><span>Spinnaker</span><span>Flux</span><span>JFrog</span><span>SonarQube</span></div></article>
+          <article class="expertise-card"><span>04 / SECURITY</span><h4>Security in the workflow</h4><p>Working with code-quality and vulnerability scanning, cloud access controls, and external secrets for Kubernetes.</p><div class="tags"><span>IAM</span><span>OCI Vault</span><span>HashiCorp Vault</span><span>External Secrets</span><span>CodeInsight</span></div></article>
+          <article class="expertise-card"><span>05 / OBSERVABILITY</span><h4>Visibility &amp; reliability</h4><p>Using monitoring, infrastructure metrics, application logs, and Kubernetes events to investigate issues.</p><div class="tags"><span>Prometheus</span><span>Grafana</span><span>Alerting</span><span>Linux</span></div></article>
+          <article class="expertise-card"><span>06 / AUTOMATION</span><h4>Less toil, more impact</h4><p>Automating release versioning and operational tasks with scripts and APIs, and exploring human-approved AI assistance.</p><div class="tags"><span>Python</span><span>Bash</span><span>GitLab API</span><span>Jira API</span><span>OPTIMUS</span></div></article>
+        </div>
       </div>
     </section>
 
     <section class="section wrap" id="projects">
       <div class="section-heading"><div><p class="eyebrow muted">03 / SELECTED WORK</p><h2>Curiosity, <em>in practice.</em></h2></div><a class="text-link" href="https://github.com/Mahimamali" target="_blank" rel="noopener noreferrer">More on GitHub ↗</a></div>
       <div class="project-grid">
-        <article class="project-card project-featured">
-          <div class="card-top"><span>01 / MACHINE LEARNING</span><a href="https://github.com/Mahimamali/Toxicity-Detection-" target="_blank" rel="noopener noreferrer" aria-label="View toxicity detection on GitHub">↗</a></div>
-          <div class="project-illustration" aria-hidden="true"><div class="signal-line"></div><span class="signal-node">✳</span><div class="signal-box">TEXT<br><strong>→</strong> INSIGHT</div><div class="signal-dots">● &nbsp; ● &nbsp; ●</div></div>
-          <div class="project-content"><h3>Toxicity Detection</h3><p>Exploring NLP and deep learning to identify toxic comments, comparing LSTM and Bi-GRU models and word embeddings.</p><div class="tags"><span>NLP</span><span>Deep learning</span><span>Python</span></div></div>
+        <article class="project-card project-featured optimus-project">
+          <div class="card-top"><span>01 / FEATURED DEVOPS PROJECT</span><span>AI-ENABLED ENGINEERING</span></div>
+          <div class="optimus-intro">
+            <div><p class="eyebrow">PIPELINES &nbsp; / &nbsp; SECURITY &nbsp; / &nbsp; INFRASTRUCTURE</p><h3>OPTIMUS</h3><p class="optimus-subtitle">Autonomous Engineering Intelligence</p></div>
+            <p>An AI-enabled platform bringing pipeline diagnosis, vulnerability remediation, and infrastructure investigation together, with human oversight and guarded actions.</p>
+          </div>
+          <div class="optimus-modules">
+            <div><span>01 / DELIVERY</span><h4>Pipeline Pulse</h4><p>Diagnoses pipeline failures and proposes fixes grounded in runbooks, with review before changes.</p></div>
+            <div><span>02 / SECURITY</span><h4>Vulnerability Vista</h4><p>Helps prioritize CVEs and guide remediation using verified vulnerability data and scan results.</p></div>
+            <div><span>03 / OPERATIONS</span><h4>Infra Sentinel</h4><p>Combines monitoring, anomaly detection, and investigation to support guarded infrastructure remediation.</p></div>
+          </div>
+          <div class="tags"><span>GitLab CI/CD</span><span>Kubernetes</span><span>Prometheus</span><span>LangGraph</span><span>Trivy</span><span>Docker</span></div>
         </article>
         <article class="project-card project-secondary">
-          <div class="card-top"><span>02 / WEB DEVELOPMENT</span><a href="https://github.com/Mahimamali/AM-Shopping-Website" target="_blank" rel="noopener noreferrer" aria-label="View AM Shopping Website on GitHub">↗</a></div>
-          <div class="shopping-art" aria-hidden="true"><div class="browser-bar"><span></span><span></span><span></span></div><div class="shopping-lines"><b></b><b></b><b></b></div><div class="shopping-blocks"><span></span><span></span><span></span></div></div>
-          <div class="project-content"><h3>AM Shopping Website</h3><p>A shopping website project with product, cart, and checkout pages.</p><div class="tags"><span>PHP</span><span>JavaScript</span><span>CSS</span></div></div>
+          <div class="card-top"><span>02 / MACHINE LEARNING</span><a href="https://github.com/Mahimamali/Toxicity-Detection-" target="_blank" rel="noopener noreferrer" aria-label="View toxicity detection on GitHub">↗</a></div>
+          <div class="project-illustration" aria-hidden="true"><div class="signal-line"></div><span class="signal-node">✳</span><div class="signal-box">TEXT<br><strong>→</strong> INSIGHT</div><div class="signal-dots">● &nbsp; ● &nbsp; ●</div></div>
+          <div class="project-content"><h3>Toxicity Detection</h3><p>Exploring NLP and deep learning to identify toxic comments, comparing LSTM and Bi-GRU models and word embeddings.</p><div class="tags"><span>NLP</span><span>Deep learning</span><span>Python</span></div></div>
         </article>
       </div>
       <p class="projects-note">More experiments and code are available on <a href="https://github.com/Mahimamali" target="_blank" rel="noopener noreferrer">GitHub ↗</a></p>
